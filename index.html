@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Joseph Iyasele chukwuma</h1>
+            </div>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home / Hero (welcoming content) -->
+        <section id="home" class="hero reveal" aria-labelledby="home-heading">
+            <h2 id="home-heading">Welcome — I'm Joseph</h2>
+            <p class="lead">Hi — I'm a web developer who builds accessible, responsive, and user-focused web experiences. Explore my projects, skills, and feel free to reach out.</p>
+            <p>
+                <a class="cta" href="#projects">See my work</a>
+                <a class="cta secondary" href="#contact">Contact me</a>
+            </p>
+        </section>
+
+        <!-- About (fixed markup) -->
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <p>I am a passionate web developer with a keen interest in creating dynamic and responsive web applications. My goal is to continuously learn and improve my skills in front-end and back-end technologies.</p>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+            <p>Selected projects I've built — click to view details.</p>
+
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <a href="#" class="project-link" aria-labelledby="p1-title">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&h=700&fit=crop" alt="Screenshot of Portfolio Website" class="project-image" />
+                        <div class="project-body">
+                            <h3 id="p1-title">Portfolio Website</h3>
+                            <p class="project-desc">Responsive portfolio built with HTML, CSS and vanilla JavaScript. Accessible and performance-focused.</p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="project-card reveal">
+                    <a href="#" class="project-link" aria-labelledby="p2-title">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=700&fit=crop" alt="Screenshot of Task Manager App" class="project-image" />
+                        <div class="project-body">
+                            <h3 id="p2-title">Task Manager App</h3>
+                            <p class="project-desc">Small CRUD app using React and localStorage for task persistence.</p>
+                            <div class="project-tags">
+                                <span>React</span><span>JS</span><span>LocalStorage</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="project-card reveal">
+                    <a href="#" class="project-link" aria-labelledby="p3-title">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&h=700&fit=crop" alt="Screenshot of API Dashboard" class="project-image" />
+                        <div class="project-body">
+                            <h3 id="p3-title">API Dashboard</h3>
+                            <p class="project-desc">Dashboard displaying data from a public API with charts and filters.</p>
+                            <div class="project-tags">
+                                <span>Node.js</span><span>Express</span><span>Chart.js</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Node.js</li>
+            </ul>
+        </section>
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+
+            <form id="contact-form" action="#" method="post" novalidate>
+                <div>
+                    <label for="full-name">Full name</label>
+                    <input type="text" id="full-name" name="name" autocomplete="name" required />
+                </div>
+
+                <div>
+                    <label for="email-address">Email address</label>
+                    <input type="email" id="email-address" name="email" autocomplete="email" required />
+                </div>
+
+                <div>
+                    <label for="phone">Phone (optional)</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+1-555-555-5555" />
+                </div>
+
+                <div>
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required />
+                </div>
+
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <div>
+                    <button type="submit">Send message</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        
+        <p> &copy; 2025</p>
+    </footer>
+</body>
+</html>
